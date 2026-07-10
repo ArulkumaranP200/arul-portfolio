@@ -1,0 +1,441 @@
+.portfolio-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 36px;
+  color: var(--text);
+  position: relative;
+  background: rgba(10, 12, 30, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 32px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.3);
+}
+
+.portfolio-shell::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 32px;
+  pointer-events: none;
+  background: radial-gradient(circle at top left, rgba(124, 58, 237, 0.24), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(6, 182, 212, 0.16), transparent 28%);
+}
+
+.login-shell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 56px);
+  padding: 24px;
+}
+
+.login-card,
+.profile-summary,
+.personal-editor,
+.about-section,
+.projects-section,
+.detail-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(15, 19, 44, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 18px 60px rgba(9, 11, 24, 0.45);
+}
+
+.login-card::after,
+.profile-summary::after,
+.personal-editor::after,
+.about-section::after,
+.projects-section::after,
+.detail-card::after {
+  content: '';
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle at top left, rgba(124, 58, 237, 0.16), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(6, 182, 212, 0.12), transparent 30%);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.login-card {
+  width: min(560px, 100%);
+  padding: 36px;
+}
+
+.portfolio-header {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+.personal-details-section {
+  display: grid;
+  gap: 18px;
+}
+
+.field-lock-hint {
+  margin-bottom: 18px;
+  color: rgba(199, 219, 255, 0.88);
+}
+
+.profile-summary,
+.personal-editor,
+.about-section,
+.projects-section,
+.detail-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(15, 19, 44, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 18px 60px rgba(9, 11, 24, 0.45);
+}
+
+.profile-summary::after,
+.personal-editor::after,
+.about-section::after,
+.projects-section::after,
+.detail-card::after {
+  content: '';
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle at top left, rgba(124, 58, 237, 0.16), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(6, 182, 212, 0.12), transparent 30%);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.profile-summary {
+  padding: 36px;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+}
+
+.profile-summary h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  letter-spacing: -0.08em;
+  line-height: 1.02;
+}
+
+.role,
+.meta,
+.contact-list p,
+.detail-card p,
+.detail-card li,
+.about-section p {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.role {
+  font-size: 1.05rem;
+  color: #d9d8ff;
+}
+
+.meta {
+  font-size: 0.98rem;
+}
+
+.contact-list {
+  margin-top: 30px;
+  display: grid;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.personal-editor {
+  padding: 36px;
+}
+
+.personal-editor h2,
+.about-section h2,
+.projects-section h2,
+.detail-card h2 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.personal-editor label,
+.project-fields label,
+.detail-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.personal-editor input,
+.personal-editor textarea,
+.project-fields input,
+.project-fields textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(7, 11, 31, 0.88);
+  color: #f3f3ff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+}
+
+.personal-editor input::placeholder,
+.personal-editor textarea::placeholder,
+.project-fields input::placeholder,
+.project-fields textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.personal-editor input:focus,
+.personal-editor textarea:focus,
+.project-fields input:focus,
+.project-fields textarea:focus {
+  border-color: rgba(6, 182, 212, 0.9);
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.18);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.about-section,
+.projects-section {
+  padding: 36px;
+}
+
+.detail-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.detail-card {
+  padding: 28px;
+  border-radius: 28px;
+  border: 1px solid rgba(124, 58, 237, 0.18);
+}
+
+.detail-card:first-child {
+  border-color: rgba(6, 182, 212, 0.18);
+}
+
+.detail-card h3 {
+  margin-bottom: 8px;
+  color: #fdfcff;
+}
+
+.detail-card ul {
+  margin: 18px 0 0;
+  padding-left: 20px;
+}
+
+.detail-card li {
+  margin-bottom: 10px;
+  line-height: 1.65;
+}
+
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.primary-button,
+.danger-button,
+.link-button {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 24px;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: 48px;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #6d35e7, #16c5f9);
+  color: #ffffff;
+  box-shadow: 0 20px 40px rgba(54, 140, 255, 0.24);
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 48px rgba(54, 140, 255, 0.32);
+}
+
+.danger-button {
+  background: rgba(255, 95, 95, 0.16);
+  color: #ff8fa3;
+}
+
+.link-button {
+  background: rgba(255, 255, 255, 0.06);
+  color: #7ed0ff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  padding: 28px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(11, 13, 30, 0.95), rgba(9, 11, 34, 0.95));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(3, 6, 24, 0.32);
+}
+
+.project-card:hover {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+}
+
+.project-preview {
+  border-radius: 26px;
+  overflow: hidden;
+  min-height: 260px;
+  background: linear-gradient(180deg, rgba(18, 24, 48, 0.96), rgba(14, 19, 39, 0.96));
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.project-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.98rem;
+}
+
+.project-fields {
+  display: grid;
+  gap: 20px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.logout-button,
+.home-login-button {
+  align-self: start;
+  background: linear-gradient(135deg, #6d35e7, #16c5f9);
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(54, 140, 255, 0.24);
+  border: none;
+  border-radius: 999px;
+  padding: 16px 28px;
+  cursor: pointer;
+  min-height: 52px;
+}
+
+.home-login-button {
+  justify-self: end;
+}
+
+.auth-input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(7, 11, 31, 0.88);
+  color: #f3f3ff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+}
+
+.auth-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.auth-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.auth-error {
+  color: #ff8fa3;
+  margin-top: 14px;
+}
+
+.secret-question {
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.reset-instruction {
+  color: rgba(199, 219, 255, 0.85);
+}
+
+@media (max-width: 980px) {
+  .portfolio-header,
+  .project-card,
+  .detail-section {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .portfolio-shell {
+    padding: 24px;
+  }
+
+  .section-title-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

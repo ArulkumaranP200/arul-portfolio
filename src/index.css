@@ -1,0 +1,82 @@
+:root {
+  --text: #c8d4ff;
+  --text-h: #eff4ff;
+  --bg: #070a1e;
+  --bg-alt: #0f132e;
+  --border: rgba(255, 255, 255, 0.08);
+  --code-bg: rgba(255, 255, 255, 0.05);
+  --accent: #7dd5ff;
+  --accent2: #9f6dff;
+  --accent-bg: rgba(125, 213, 255, 0.12);
+  --accent-border: rgba(125, 213, 255, 0.28);
+  --shadow: rgba(0, 0, 0, 0.35) 0 30px 80px -30px;
+
+  --sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --heading: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+
+  font: 16px/1.65 var(--sans);
+  letter-spacing: 0.02em;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(125, 213, 255, 0.14), transparent 18%),
+    radial-gradient(circle at bottom right, rgba(159, 109, 255, 0.12), transparent 22%),
+    linear-gradient(180deg, #060819 0%, #090d1e 100%);
+  overflow-x: hidden;
+}
+
+#root {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 28px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 3.2vw, 4rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.8vw, 2rem);
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+input,
+textarea {
+  border-radius: 16px;
+}
+
+::selection {
+  background: rgba(125, 213, 255, 0.28);
+  color: #ffffff;
+}
