@@ -8,6 +8,7 @@ const initialPersonalDetails = {
   email: 'aswanth200215@email.com',
   phone: '+91 97917 63711',
   website: '',
+  linkedin: 'https://www.linkedin.com/in/arul-kumaran-p-3755ba22a',
   summary:
     'Frontend-focused engineer with hands-on experience building web applications using HTML, CSS, JavaScript, Angular.js, Python, Django and Java Spring Boot. Comfortable working across UI and backend components to deliver functional, user-friendly systems.',
 }
@@ -70,8 +71,8 @@ const initialProjects = [
     title: 'New Life Matrimony',
     description:
       'Developing a secure matchmaking platform with Google login, email verification, personalized suggestions, and admin controls for user and content management.',
-    tech: 'HTML, CSS, JavaScript, Python (Django), PostgreSQL',
-    link: '',
+    tech: 'HTML, CSS, JavaScript, React.js, Python (Django), PostgreSQL',
+    link: 'https://nlm-2026.vercel.app/',
     imageUrl: '',
   },
 ]
@@ -191,10 +192,20 @@ function App() {
           <div className="detail-card">
             <h2>Personal details</h2>
             <div className="contact-list">
-              <p>{personal.location}</p>
-              <p>{personal.email}</p>
-              <p>{personal.phone}</p>
-              {personal.website && <p>{personal.website}</p>}
+              <p><strong>Location:</strong> {personal.location}</p>
+              <p><strong>Email:</strong> {personal.email}</p>
+              <p><strong>Phone:</strong> {personal.phone}</p>
+              {personal.website && (
+                <p><strong>Website:</strong> {personal.website}</p>
+              )}
+              {personal.linkedin && (
+                <p>
+                  <strong>LinkedIn:</strong>{' '}
+                  <a href={personal.linkedin} target="_blank" rel="noreferrer">
+                    {personal.linkedin}
+                  </a>
+                </p>
+              )}
             </div>
           </div>
         </section>
@@ -407,6 +418,13 @@ function App() {
               <p>{personal.email}</p>
               <p>{personal.phone}</p>
               {personal.website && <p>{personal.website}</p>}
+              {personal.linkedin && (
+                <p>
+                  <a href={personal.linkedin} target="_blank" rel="noreferrer">
+                    LinkedIn
+                  </a>
+                </p>
+              )}
             </div>
           </div>
           <button className="logout-button" type="button" onClick={() => {
@@ -539,6 +557,16 @@ function App() {
                 value={personal.website}
                 disabled={personalInputsDisabled}
                 onChange={(event) => handlePersonalChange('website', event.target.value)}
+                placeholder="Optional"
+              />
+            </label>
+            <label>
+              LinkedIn
+              <input
+                type="text"
+                value={personal.linkedin}
+                disabled={personalInputsDisabled}
+                onChange={(event) => handlePersonalChange('linkedin', event.target.value)}
                 placeholder="Optional"
               />
             </label>

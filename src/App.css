@@ -362,6 +362,11 @@
   flex-wrap: wrap;
 }
 
+.project-actions .link-button {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+}
+
 .logout-button,
 .home-login-button {
   align-self: start;
