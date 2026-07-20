@@ -247,21 +247,19 @@ function App() {
 
           <div className="detail-column">
             <h2>Education</h2>
-            {initialEducation.map((education) => (
-              <div className="detail-card" key={education.institution}>
-                <div className="detail-card-header">
-                  <div>
-                    <h3>{education.institution}</h3>
-                    <p className="role">{education.degree}</p>
-                  </div>
+            <div className="timeline">
+              {initialEducation.map((education) => (
+                <div className="t-item" key={education.institution}>
+                  <h3>{education.institution}</h3>
+                  <p className="role">{education.degree}</p>
+                  <ul>
+                    {education.details.map((detail, index) => (
+                      <li key={index}>{detail}</li>
+                    ))}
+                  </ul>
                 </div>
-                <ul>
-                  {education.details.map((detail, index) => (
-                    <li key={index}>{detail}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </section>
 
@@ -478,21 +476,19 @@ function App() {
 
         <div className="detail-column">
           <h2>Education & Skills</h2>
-          {initialEducation.map((education) => (
-            <div className="detail-card" key={education.institution}>
-              <div className="detail-card-header">
-                <div>
-                  <h3>{education.institution}</h3>
-                  <p className="role">{education.degree}</p>
-                </div>
+          <div className="timeline">
+            {initialEducation.map((education) => (
+              <div className="t-item" key={education.institution}>
+                <h3>{education.institution}</h3>
+                <p className="role">{education.degree}</p>
+                <ul>
+                  {education.details.map((detail, index) => (
+                    <li key={index}>{detail}</li>
+                  ))}
+                </ul>
               </div>
-              <ul>
-                {education.details.map((detail, index) => (
-                  <li key={index}>{detail}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
+            ))}
+          </div>
           <div className="detail-card">
             <h3>Skills</h3>
             <p>
