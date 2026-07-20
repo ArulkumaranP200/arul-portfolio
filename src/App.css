@@ -127,10 +127,11 @@
 }
 
 .profile-photo {
-  width: 96px;
-  height: 96px;
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 15%;
   flex-shrink: 0;
   border: 2px solid rgba(125, 213, 255, 0.4);
   box-shadow: 0 12px 30px rgba(9, 11, 24, 0.5);
@@ -525,7 +526,7 @@
   }
 
   .profile-photo {
-    width: 72px;
-    height: 72px;
+    width: 100px;
+    height: 100px;
   }
 }
