@@ -206,6 +206,12 @@ function App() {
                   </a>
                 </p>
               )}
+              <p>
+                <strong>Resume:</strong>{' '}
+                <a href="/Arul-Resume-26.pdf" target="_blank" rel="noreferrer">
+                  View Resume (PDF)
+                </a>
+              </p>
             </div>
           </div>
         </section>
@@ -425,6 +431,11 @@ function App() {
                   </a>
                 </p>
               )}
+              <p>
+                <a href="/Arul-Resume-26.pdf" target="_blank" rel="noreferrer">
+                  View Resume (PDF)
+                </a>
+              </p>
             </div>
           </div>
           <button className="logout-button" type="button" onClick={() => {
