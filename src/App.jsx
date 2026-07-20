@@ -177,10 +177,13 @@ function App() {
       <header className="portfolio-header">
         <div className="top-row">
           <div className="profile-summary">
-            <div>
-              <span className="section-label">Portfolio</span>
-              <h1>{personal.name}</h1>
-              <p className="role">{personal.title}</p>
+            <div className="profile-photo-row">
+              <img className="profile-photo" src="/profile.jpeg" alt={personal.name} />
+              <div>
+                <span className="section-label">Portfolio</span>
+                <h1>{personal.name}</h1>
+                <p className="role">{personal.title}</p>
+              </div>
             </div>
           </div>
           <button className="primary-button home-login-button" type="button" onClick={() => setAuthStage('login')}>
@@ -412,11 +415,14 @@ function App() {
       <header className="portfolio-header">
         <div className="top-row">
           <div className="profile-summary">
-            <div>
-              <span className="section-label">Portfolio</span>
-              <h1>{personal.name}</h1>
-              <p className="role">{personal.title}</p>
-              <p className="meta">{personal.location}</p>
+            <div className="profile-photo-row">
+              <img className="profile-photo" src="/profile.jpeg" alt={personal.name} />
+              <div>
+                <span className="section-label">Portfolio</span>
+                <h1>{personal.name}</h1>
+                <p className="role">{personal.title}</p>
+                <p className="meta">{personal.location}</p>
+              </div>
             </div>
             <div className="contact-list">
               <p>{personal.email}</p>
